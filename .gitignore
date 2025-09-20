@@ -1,0 +1,46 @@
+ # Jupyter Notebook
+   .ipynb_checkpoints/
+   */.ipynb_checkpoints/*
+
+   # Python
+   __pycache__/
+   *.py[cod]
+   *$py.class
+   *.so
+   .Python
+   build/
+   develop-eggs/
+   dist/
+   downloads/
+   eggs/
+   .eggs/
+   lib/
+   lib64/
+   parts/
+   sdist/
+   var/
+   .Python
+   build/
+   develop-eggs/
+   dist/
+   downloads/
+   eggs/
+   .eggs/
+   lib/
+   lib64/
+   parts/
+   sdist/
+   var/
+   .DS_Store
+   Thumbs.db
+
+  # Data files (if large)
+  *.csv
+  *.json
+  # *.pkl  # Commented out to include model files
+  *.joblib
+
+  # Model files (if large)
+  *.h5
+  # *.pkl  # Commented out to include model files
+  *.joblib
